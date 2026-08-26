@@ -1,4 +1,4 @@
-# Threat Hunting & Purple Team Detection Engineering Lab Wiki
+# 🏹 Threat Hunting & Purple Team Detection Engineering Lab Wiki
 
 Welcome to the technical documentation for the _Threat Hunting & Purple Team Detection Engineering Lab_! This Wiki explains how the lab is designed, built, validated, and improved over time.
 
@@ -6,15 +6,18 @@ This project uses a segmented Proxmox environment to reproduce controlled advers
 
 > **Project status:** _Active development_. Wiki pages and project components are labeled as _Implemented_, _In Progress_, or _Planned_ so that proposed work is not presented as completed work.
 
-## Wiki Navigation
+## Wiki Navigation - Start Here
 
-### Start Here
+Below are some of the links you should check out first before attempting to reproduce this project. They will give you good introductory information on what this lab is about, which materials you need, and how to get started. Step-by-step instructions on how to recreate this lab can be found on the pages that pertain to the [Project Roadmap](#project-roadmap) section. Have fun!
 
-- Project Scope & Objectives
-- Project Roadmap
-- Lab Architecture
-- Network Architecture
-- Security & Ethical Use
+- [Project Scope & Objectives](#scope--objectives)
+- [Lab Architecture](#lab-architecture)
+- [Project Roadmap](#project-roadmap)
+- [Responsible Use](#responsible-use)
+
+## Wiki Navigation - Other Topics
+
+For a more detailed documentation guide, feel free to explore the next link categories in any order.
 
 ### Infrastructure and Configuration
 
@@ -68,6 +71,12 @@ The repository's `README.md` file provides a concise public introduction to the 
 - Completed attack-to-detection case studies
 
 ## Project at a Glance
+
+### Scope & Objectives
+
+In this lab project...
+
+### Workflow
 
 The central purple-team workflow is a repeatable feedback loop, as represented in the graph below:
 
@@ -181,7 +190,7 @@ If you encounter a problem while reviewing or reproducing the lab, follow the st
 1. Check the Wiki page for the affected phase.
 2. Review Troubleshooting and the repository's `docs/troubleshooting/` folder.
 3. Search existing GitHub Issues.
-4. Open a new issue describing the expected result, actual result, relevant phase, sanitized logs, and troubleshooting already attempted.
+4. Open a new Issue describing the expected result, actual result, relevant phase, sanitized logs, and troubleshooting already attempted.
 
 > **Note:** Never include credentials, tokens, private keys, personal information, private addressing, or other sensitive data in an issue!
 
